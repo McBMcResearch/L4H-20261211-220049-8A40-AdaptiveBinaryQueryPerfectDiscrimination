@@ -42,7 +42,7 @@ private lemma exists_povm_basis {d m : ℕ} (M : Fin m → Matrix (Fin d) (Fin d
   refine ⟨z_of, fun i => (e i).1, fun i => ⟨v_of i, hv i⟩, ?_⟩
   exact hli_s.comp e e.injective
 
-theorem wishpool_solution : ¬ wishpool_target_prop := by
+theorem wishpool_disproof : ¬ wishpool_target_prop := by
   let _ : PartialOrder ℂ := Complex.partialOrder
   rintro ⟨d, n, hd, hdn, q, ρ, hqpos, hqsum, hρinj, hρ, m, M, f, hMpsd, hMsum, hfne, hprob⟩
   have psd_factor : ∀ {A : Matrix (Fin d) (Fin d) ℂ},
